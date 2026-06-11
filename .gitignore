@@ -1,0 +1,25 @@
+# Compiled binaries and build artifacts
+*.exe
+*.o
+*.obj
+*.out
+*.a
+*.lib
+*.dll
+
+# Dev-C++ generated files
+Makefile.win
+*.layout
+
+# Common build directories
+build/
+Debug/
+Release/
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+Desktop.ini
